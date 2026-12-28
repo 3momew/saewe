@@ -1,0 +1,20 @@
+
+{
+  "name": "discord-multi-music-bot",
+  "version": "1.0.0",
+  "description": "Discord Multi Bot Music System",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "distube": "^5.2.3",
+    "@distube/youtube": "^1.0.4",
+    "@distube/soundcloud": "^2.0.4",
+    "@distube/spotify": "^2.0.2",
+    "@distube/yt-dlp": "^2.0.1",
+    "@discordjs/voice": "^0.18.0",
+    "@discordjs/opus": "^0.10.0"
+  }
+}
